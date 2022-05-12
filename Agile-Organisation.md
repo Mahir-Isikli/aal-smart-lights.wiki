@@ -1,0 +1,4 @@
+- we will do sprints of 2 weeks
+- we will do a bi-weekly each on tuesdays and fridays
+- on a sprint-change (every 2nd tue) we will review what we have achieved and plan the new tasks afterwards
+- on every other tuesdays we will do a refinement of issued that can be planned on the next sprint
