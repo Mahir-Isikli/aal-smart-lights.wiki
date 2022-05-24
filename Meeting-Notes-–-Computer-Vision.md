@@ -1,5 +1,8 @@
 ## Meeting 27.05.22
 
+|Time keeper | Minute Taker|
+|---|---|
+| | |
 ### Discussion
 * nothing here yet
 
@@ -20,3 +23,7 @@
 * Pictures are taken from the side with the legs visible
 * working position consists of: elbow on the table, relatively straight back, hands on keyboard
 * **not** working position consists of: head turned away, hands on face, (head on table)
+
+| Chief Next Meeting|
+| ----------- | 
+| Mahir    | 
