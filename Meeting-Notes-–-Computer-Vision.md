@@ -1,15 +1,17 @@
-## Meeting 31.05.22 14:00
+## Meeting 31.05.22 – 14:00
 
 |Time keeper | Minute Taker|
 |---|---|
-| | |
+| -|- |
+
 ### Discussion
 
 ## Meeting 27.05.22
 
 |Time keeper | Minute Taker|
 |---|---|
-| | |
+| Örsan|  Ege|
+
 ### Discussion
 We explained Mahir, what we today earlier talked about.
 We also evaluated different camera models and decided for TP-Link Tapo C-200, because it's more scalable than the other alternative and also there are sample codes using this specific model.
@@ -18,7 +20,7 @@ We also evaluated different camera models and decided for TP-Link Tapo C-200, be
 - [ ] Everybody uploads the photos.
 - [ ] Ege trains the model for working/not-working detection and connects the saved model with the prediction pipeline.
 - [ ] Örsan reads and understands the sample codes with the camera.
-- [ ] Mahir writes Jonas to order the camera.
+- [x] Mahir writes Jonas to order the camera.
 - [ ] Mahir tries to setup the camera in a local network.
 ---
 
