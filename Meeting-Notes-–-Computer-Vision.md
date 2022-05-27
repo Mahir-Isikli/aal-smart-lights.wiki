@@ -23,8 +23,9 @@
 https://www.raspberrypi.com/documentation/accessories/camera.html
 - https://www.amazon.de/Tapo-C200-%C3%9Cberwachungskamera-Linsenschwenkung-1080p-Aufl%C3%B6sung/dp/B07XLML2YS/ref=pd_sbs_sccl_3_2/261-8580637-4470743?pd_rd_w=lLIa9&content-id=amzn1.sym.5cb0d797-c494-4ef9-9229-f54873a5d2fa&pf_rd_p=5cb0d797-c494-4ef9-9229-f54873a5d2fa&pf_rd_r=BEXTS95564X0NH3AB1T2&pd_rd_wg=6M2Wx&pd_rd_r=bbcd6274-71c1-4792-9dc9-d208ac128398&pd_rd_i=B07XLML2YS&th=1
 
-- Git repo for experimental communication with Tapo cameras: 
+- Git-repos for experimental communication with Tapo cameras: 
 https://github.com/JurajNyiri/pytapo
+https://github.com/markszabo/tapo-c200-timelapse
 
 - [ ] Collect at least 100 pictures per person of working and not working people @All
 * Pictures are taken from the side with the legs visible
