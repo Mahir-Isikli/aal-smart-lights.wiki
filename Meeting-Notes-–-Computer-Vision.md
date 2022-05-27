@@ -4,7 +4,11 @@
 |---|---|
 | | |
 ### Discussion
-* nothing here yet
+We explained Mahir, what we today earlier talked about.
+We also evaluated different camera models and decided for TP-Link Tapo C-200, because it's more scalable than the other alternative and also there are sample codes using this specific model.
+
+#### To Do:
+- [ ] Mahir writes Jonas to order the camera.
 
 ---
 
@@ -17,7 +21,7 @@
 
 ### To Dos
 
-- [ ] Research cameras that are viable for the office setup @Örsan
+- [x] Research cameras that are viable for the office setup @Örsan
 * Cameras that are usable over WIFI/Bluetooth Low Energy
 - https://www.raspberrypi.com/products/pi-noir-camera-v2/
 https://www.raspberrypi.com/documentation/accessories/camera.html
@@ -27,7 +31,7 @@ https://www.raspberrypi.com/documentation/accessories/camera.html
 https://github.com/JurajNyiri/pytapo
 https://github.com/markszabo/tapo-c200-timelapse
 
-- [ ] Collect at least 100 pictures per person of working and not working people @All
+- [x] Collect at least 100 pictures per person of working and not working people @All
 * Pictures are taken from the side with the legs visible
 * working position consists of: elbow on the table, relatively straight back, hands on keyboard
 * **not** working position consists of: head turned away, hands on face, (head on table)
@@ -35,3 +39,5 @@ https://github.com/markszabo/tapo-c200-timelapse
 | Chief Next Meeting|
 | ----------- | 
 | Mahir    | 
+
+
