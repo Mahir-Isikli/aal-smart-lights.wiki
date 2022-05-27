@@ -8,8 +8,8 @@
 
 ### To Dos
 
-[] Ege will create a PR for the activity detection
-[] Paul will add the read me.
+- [] Ege will create a PR for the activity detection
+- [] Paul will add the read me and close the devcontainer pull request.
 
 | Chief Next Meeting|
 | ----------- | 
