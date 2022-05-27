@@ -1,10 +1,11 @@
 ## Meeting 31.05.22 – 14:00
 
-|Time keeper | Minute Taker|
-|---|---|
-| -|- |
+|Time keeper | Minute Taker| Chief |
+|---|---|---|
+| - | - | - |
 
 ### Discussion
+* Is the camera setup working adequately for our use case? @Mahir
 
 ## Meeting 27.05.22
 
