@@ -8,7 +8,8 @@
 
 ### To Dos
 
-- [] Ege will create a PR for the activity detection
+[] Ege will create a PR for the activity detection
+[] Paul will add the read me.
 
 | Chief Next Meeting|
 | ----------- | 
