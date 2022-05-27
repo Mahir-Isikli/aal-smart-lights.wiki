@@ -2,9 +2,13 @@
 
 |Time keeper | Minute Taker|
 |---|---|
-|- | -|
+|Örsan | Ege|
 ### Discussion
 * nothing here yet
+
+### To Dos
+
+- [] Ege will create a PR for the activity detection
 
 | Chief Next Meeting|
 | ----------- | 
