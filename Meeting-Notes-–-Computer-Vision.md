@@ -14,7 +14,7 @@
 | Örsan|  Ege|
 
 ### Discussion
-We explained Mahir, what we today earlier talked about.
+We explained Mahir, what we earlier today talked about.
 We also evaluated different camera models and decided for TP-Link Tapo C-200, because it's more scalable than the other alternative and also there are sample codes using this specific model.
 
 #### To Do:
