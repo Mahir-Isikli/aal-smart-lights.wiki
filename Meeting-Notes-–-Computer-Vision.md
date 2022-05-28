@@ -19,7 +19,7 @@ We also evaluated different camera models and decided for TP-Link Tapo C-200, be
 
 #### To Do:
 - [ ] Everybody uploads the photos.
-- [ ] Ege trains the model for working/not-working detection and connects the saved model with the prediction pipeline.
+- [x] Ege trains the model for working/not-working detection and connects the saved model with the prediction pipeline.
 - [ ] Örsan reads and understands the sample codes with the camera.
 - [x] Mahir writes Jonas to order the camera.
 - [ ] Mahir tries to setup the camera in a local network.
