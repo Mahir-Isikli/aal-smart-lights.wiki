@@ -5,7 +5,7 @@
 | - | - | - |
 
 ### Discussion
-* Is the camera setup working adequately for our use case? @Mahir
+* How should be process the camera feed? @Mahir
 
 ## Meeting 27.05.22
 
@@ -19,10 +19,10 @@ We also evaluated different camera models and decided for TP-Link Tapo C-200, be
 
 #### To Do:
 - [ ] Everybody uploads the photos.
-- [x] Ege trains the model for working/not-working detection and connects the saved model with the prediction pipeline.
 - [ ] Örsan reads and understands the sample codes with the camera.
+- [x] Ege trains the model for working/not-working detection and connects the saved model with the prediction pipeline.
 - [x] Mahir writes Jonas to order the camera.
-- [ ] Mahir tries to setup the camera in a local network.
+- [x] Mahir tries to setup the camera in a local network.
 
 
 ## Meeting 24.05.22
