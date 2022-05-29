@@ -5,7 +5,8 @@
 | - | - | - |
 
 ### Discussion
-* How should we process the camera feed? @Mahir
+* How should we process the camera feed? Either we use captured images or try to use the live video feed. @Mahir
+* Shall we tackle the feature of distinguishing between good and bad posture next after working/not working being done? @Mahir
 
 ## Meeting 27.05.22
 
