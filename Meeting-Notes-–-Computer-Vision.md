@@ -5,7 +5,7 @@
 | - | - | - |
 
 ### Discussion
-* How should be process the camera feed? @Mahir
+* How should we process the camera feed? @Mahir
 
 ## Meeting 27.05.22
 
