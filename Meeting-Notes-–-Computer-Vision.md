@@ -2,11 +2,15 @@
 
 |Time keeper | Minute Taker| Chief |
 |---|---|---|
-| - | - | - |
+| - | Mahir | - |
 
 ### Discussion
 * How should we process the camera feed? Either we use captured images or try to use the live video feed. @Mahir
-* Shall we tackle the feature of distinguishing between good and bad posture next after working/not working being done? @Mahir
+* Shall we tackle the feature of distinguishing between good and bad posture next after working/not working being done?
+[Sitting Posture Recognition Based on OpenPose](https://iopscience.iop.org/article/10.1088/1757-899X/677/3/032057/pdf) @Mahir
+
+#### To Do:
+- [ ] Document how to setup camera and code @Mahir
 
 ## Meeting 27.05.22
 
