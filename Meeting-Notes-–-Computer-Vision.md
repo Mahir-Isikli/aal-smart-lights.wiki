@@ -1,3 +1,15 @@
+## Meeting 03.06.22
+
+|Time keeper | Minute Taker| Chief |
+|---|---|---|
+| - | - | Mahir|
+
+### Discussion
+
+
+#### To Do:
+
+
 ## Meeting 31.05.22 – 14:00
 
 |Time keeper | Minute Taker| Chief |
@@ -11,6 +23,10 @@
 
 #### To Do:
 - [ ] Document how to setup camera and code @Mahir
+- [ ] Integrate object detection to activity detection @Ege
+- [ ] Upload pictures of William and Paul @Örsan
+- [ ] Take new working and not working pictures from the side where objects such as keyboard, mouse and/or phone are visible
+- [ ] Create Miro Board for the Light Concept and share it with the big group
 
 ## Meeting 27.05.22
 
